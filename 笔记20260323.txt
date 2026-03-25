@@ -1,0 +1,197 @@
+Q：老师，我不是计算机专业的，能找到大模型相关工作吗
+掌握AI大模型的原理，使用
+积累你的项目简历
+*** RAG, Agent，模型微调，Coze/Dify
+Agent：LangChain, LangGraph, LlamaIndex, Qwen-Agent
+Manus, AI编程工具，OpenClaw
+多模态：
+
+Q：老师 我现在有个疑惑 ai应用太多了 看不过来 哪些是应该
+最需要抓住的
+
+Q：非计算机专业，首次适合什么岗位
+AI应用
+
+Q：在读博士适合学这个找工作吗
+可以的
+
+Q：AI编程经常没达到逾期效果，怎么去分析哪里出了问题，该怎么去调试优化？
+测试集 => 发现问题
+1）人工调，理解现在的代码，核心代码逻辑
+2）AI输出结果的过程，写入到 .log 日志
+分析日志
+
+
+Q：智能体这个说法是针对开发者的吧，用户都在哪儿找到我们开发的智能体？
+大厂的工具，kimi kimi claw
+豆包
+
+https://tiktokenizer.vercel.app/
+Cursor compose 2  kimi 2.5
+token
+
+人工智能 => 33574
+
+
+https://bailian.console.aliyun.com/cn-beijing?spm=5176.12818093_47.resourceCenter.2.47042cc9I3WrEg&tab=api#/api
+
+阿里云百炼：https://bailian.console.aliyun.com/cn-beijing
+注册账号：若无阿里云账号，需首先注册。
+
+如遇问题，请参见注册阿里云账号。
+开通阿里云百炼：使用阿里云主账号前往阿里云百炼大模型服务平台，阅读并同意协议后，将自动开通阿里云百炼，如果未弹出服务协议，则表示您已经开通。
+
+如果开通服务时提示“您尚未进行实名认证”，请先进行实名认证。
+获取API Key：前往密钥管理页面，单击创建API Key，即可通过API KEY调用大模型。
+
+建议：将 DASHSCOPE_API_KEY 放到环境变量中
+
+review = '这款音效特别好 给你意想不到的音质。'
+messages=[
+    {"role": "system", "content": "你是一名舆情分析师，帮我判断产品口碑的正负向，回复请用一个词语：正向 或者 负向"},
+    {"role": "user", "content": review}
+  ]
+
+阿里云百炼 => 工作台 => 模型用量
+qwen-max：贵，最好
+qwen-turbo
+qwen-flash：快速，最便宜
+
+方法1： 在命令行中，输入 pip install dashscope
+pip install dashscope -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+方法2：Trae, Lingma （AI编程工具，免费）
+Cursor, Claude Code
+把报错的信息，贴给AI编程工具，它会自动帮你安装
+pip install dashscope
+
+system：第一句，规定AI的角色
+user：用户提问
+assistant：AI回复
+function：工具调用结果
+
+AI编程：
+国外：Cursor, Claude Code（付费）
+国内：Trae, Lingma, CodeBuddy （免费）
+
+qwen-vl：多模态理解（图片理解）
+OCR：文本识别
+
+dashscope, api_key
+
+
+Q: 如何在jupyter中安装 dashscope
+方法1：使用命令行 cmd
+输入 pip install dashscope
+pip install dashscope -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+方法2：在  cursor/trae界面，右侧的AI聊天框中：
+输入：帮我pip install dashscope 
+
+cursor.com 里面会有会员，pro 20美金/月
+trae, lingma 国内的工具，免费
+
+
+Q：..从扣子实现换到代码实现。。。
+老师能重新师范一下吗
+
+
+
+Q：装了Pathon环境是不是就可以了？
+
+
+Q：ModuleNotFoundError: No module named 'dashscope'. 刚刚pip
+
+
+Q：现在报错直接把代码和错误扔给ai就好了
+
+
+Q：dashscope 是调用所有不同大模型API都是用这个dashscope吗
+了dashscope
+对的，dashscope 里面有很多开源的大模型 + 阿里自家的大模型
+qwen, deepseek
+
+kimi, glm 可以用kimi, glm的API KEY
+
+Q：创建API Key 和环境变量设置，笔记里有吗？
+
+
+Q：老师，可以讲下怎么用cursor定制化做ppt吗
+
+Q：这个作业是用jupyter来完成么？
+可以jupyter，也可以是 cursor, trae等IDE 运行出来的结果
+有个python运行环境就可以
+
+学习成本降低好多
+
+
+Q：在调用API中定义了Tool，大模型就一定会调用tool吗？
+不一定
+
+Q：如果做视频内容分析的话，做AI视频媒资分析，应该用什么样的大模型？
+qwen3.5
+
+
+
+Q：多轮对话每次AI的回答都要累加再次喂给AI吗？ 那提示词会越来越大，需要在实现时 手动控制提示词不超过max吗？
+需要累加给AI
+会可能超过max，如果超过max，AI会报错
+
+
+能重新示范一下整个流程吗
+
+
+Q：怎么打卡？
+
+
+Q：环境变量如何配置
+windows，
+变量名： DASHSCOPE_API_KEY
+变量值：
+查找下阿里云百炼上的 API KEY
+
+
+小白表示不知道怎么问问题。。。
+
+
+Q：可以把文档发一下吗
+课后在网盘中查看
+
+
+有kimi额度，阿里百炼是不是可以换成kimi来练习。
+
+
+Q：安装了lingma，还需要安装Vscode吗 还是直接用vscode的插件就行了？
+不需要，lingma 其实就是一个vscode
+
+
+Q：明码就是直接在代码里写api key 暗码就是把api key保存到
+环境变量里。
+
+
+Q：老师如果我们入职面试是可以ai编程吗
+
+
+Q：个性开发用什么ai编程软件？
+code agent, vibe coding
+国内：Trae, lingma, codebuddy
+国外：cursor, claude code
+
+Q：直接安装lingma和用vscode的lingma插件，两个一样吗
+差不多
+lingma 软件会更好一些
+
+Q：DeepSeek不行 我安装pip错误DeepSeek说识别不了我的错误提示 明天注册一个千问
+kimi
+trae, lingma
+
+langchain, langgraph 通用
+qwen-agent 快速开发
+llamaindex RAG开发
+autogen 多智能体
+deepagent + skills
+
+
+
+
+
